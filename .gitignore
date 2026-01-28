@@ -1,0 +1,28 @@
+# Imagens (podem ser grandes)
+images/*.jpg
+images/*.jpeg
+images/*.png
+images/*.gif
+images/*.webp
+
+# Mantém apenas o README
+!images/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

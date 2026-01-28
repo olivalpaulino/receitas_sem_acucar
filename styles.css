@@ -1,0 +1,614 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero-subtitle {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #ffd700;
+}
+
+.hero-description {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.hero-text {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* Offer Section */
+.offer-section {
+    padding: 60px 20px;
+    background-color: #f8f9fa;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.offer-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 40px;
+    color: #667eea;
+}
+
+.pricing-box {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    margin: 40px auto;
+    max-width: 500px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.price-old {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.strike {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.price-new {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #667eea;
+    margin: 20px 0;
+}
+
+.price-label {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #666;
+}
+
+.price-installment {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.price-note {
+    font-size: 0.9rem;
+    color: #e74c3c;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.cta-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px 40px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 50px;
+    margin: 30px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+}
+
+.features-list {
+    list-style: none;
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: left;
+}
+
+.features-list li {
+    font-size: 1.1rem;
+    padding: 10px 0;
+    color: #333;
+}
+
+/* Recipes Section */
+.recipes-section {
+    padding: 60px 20px;
+    background-color: white;
+}
+
+.recipes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.recipe-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+}
+
+.recipe-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    background-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.recipe-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.recipe-image img[src=""],
+.recipe-image img:not([src]) {
+    opacity: 0;
+}
+
+.recipe-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    padding: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.recipe-subtitle {
+    font-size: 1rem;
+    color: #666;
+    padding: 0 20px 20px;
+    text-align: center;
+}
+
+.recipes-more {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 40px;
+    color: #667eea;
+}
+
+/* Access Section */
+.access-section {
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    text-align: center;
+}
+
+.access-section .section-title {
+    color: white;
+}
+
+.access-text {
+    font-size: 1.1rem;
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+.access-text a {
+    color: #ffd700;
+    text-decoration: underline;
+}
+
+/* About Section */
+.about-section {
+    padding: 60px 20px;
+    background-color: #f8f9fa;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.about-image {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    background-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    min-height: 400px;
+    object-fit: cover;
+}
+
+.about-image img[src=""],
+.about-image img:not([src]) {
+    opacity: 0;
+}
+
+.about-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+}
+
+/* Bonus Section */
+.bonus-section {
+    padding: 60px 20px;
+    background-color: white;
+    text-align: center;
+}
+
+.bonus-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.bonus-card {
+    background: white;
+    border: 3px solid #667eea;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+}
+
+.bonus-number {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #667eea;
+    margin-bottom: 20px;
+}
+
+.bonus-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background-color: #f0f0f0;
+    background-image: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bonus-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.bonus-image img[src=""],
+.bonus-image img:not([src]) {
+    opacity: 0;
+}
+
+.bonus-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.bonus-price {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.bonus-free {
+    display: block;
+    color: #e74c3c;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* For Who Section */
+.for-who-section {
+    padding: 60px 20px;
+    background-color: #f8f9fa;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin: 40px 0;
+}
+
+.check-list {
+    list-style: none;
+}
+
+.check-list li {
+    font-size: 1.1rem;
+    padding: 12px 0;
+    color: #333;
+}
+
+.sub-section-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #667eea;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+    padding: 60px 20px;
+    background-color: white;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.testimonial-card {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    background: white;
+    padding: 30px;
+}
+
+.testimonial-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.testimonial-stars {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.testimonial-text {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    font-style: italic;
+}
+
+.testimonial-author {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #667eea;
+    text-align: right;
+    margin-top: auto;
+}
+
+/* Final CTA Section */
+.final-cta-section {
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+}
+
+.program-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.program-subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.pricing-box-final {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    margin: 40px auto;
+    max-width: 500px;
+    color: #333;
+}
+
+.pricing-box-final .price-old,
+.pricing-box-final .price-new,
+.pricing-box-final .price-installment {
+    color: #333;
+}
+
+.pricing-box-final .price-new {
+    color: #667eea;
+}
+
+.pricing-box-final .cta-button {
+    margin: 30px 0 20px;
+}
+
+/* Guarantee Section */
+.guarantee-section {
+    padding: 60px 20px;
+    background-color: #f8f9fa;
+    text-align: center;
+}
+
+.guarantee-text {
+    font-size: 1.2rem;
+    margin: 20px 0;
+}
+
+.guarantee-list {
+    list-style: none;
+    max-width: 500px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.guarantee-list li {
+    font-size: 1.1rem;
+    padding: 10px 0;
+}
+
+.guarantee-bold {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #e74c3c;
+    margin: 30px 0;
+}
+
+.guarantee-text a {
+    color: #667eea;
+    text-decoration: underline;
+}
+
+/* FAQ Section */
+.faq-section {
+    padding: 60px 20px;
+    background-color: white;
+}
+
+.faq-section .section-title {
+    text-align: center;
+    text-transform: lowercase;
+    font-size: 2rem;
+}
+
+.faq-item {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #667eea;
+}
+
+.faq-question {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.faq-answer {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #666;
+}
+
+.faq-answer a {
+    color: #667eea;
+    text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 1.8rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.5rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .price-new {
+        font-size: 2.5rem;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .recipes-grid,
+    .bonus-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .two-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-button {
+        font-size: 1.1rem;
+        padding: 15px 30px;
+    }
+}
